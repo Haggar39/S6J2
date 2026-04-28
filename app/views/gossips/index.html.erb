@@ -1,0 +1,10 @@
+<h1>Liste des potins</h1>
+<%= link_to "Créer un nouveau potin", new_gossip_path %>
+
+<ul>
+  <% @gossips.each do |gossip| %>
+    <li>
+      <%= link_to gossip.title, gossip_path(gossip) %>
+    </li>
+  <% end %>
+</ul>
